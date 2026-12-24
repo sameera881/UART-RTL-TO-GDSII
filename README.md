@@ -135,25 +135,25 @@ The synthesis stage includes:
 
 ### Synthesis Schematic
 
-![Synthesis Schematic](Synthesis_Results/Schematic.png)
+![Synthesis Schematic](Synthesis_results/Schematic.png)
 
 ### Synthesis Reports
 
 **Area Report**
 
-![Synthesis Area](Synthesis_Results/synthesis_area.png)
+![Synthesis Area](Synthesis_results/synthesis_area.png)
 
 **Gate Report**
 
-![Synthesis Gates](Synthesis_Results/synthesis_gates.png)
+![Synthesis Gates](Synthesis_results/synthesis_gates.png)
 
 **Power Report**
 
-![Synthesis Power](Synthesis_Results/synthesis_power.png)
+![Synthesis Power](Synthesis_results/synthesis_power.png)
 
 **Timing Report**
 
-![Synthesis Timing](Synthesis_Results/synthesis_timing.png)
+![Synthesis Timing](Synthesis_results/synthesis_timing.png)
 
 ## Physical Design Results
 
