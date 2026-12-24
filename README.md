@@ -83,13 +83,12 @@ UART-RTL-TO-GDSII/
 │
 ├── Physical_Design_Results/
 │   ├── floorplan.png
-│   ├── endcaps_welltaps.png
 │   ├── power_rings.png
 │   ├── power_stripes.png
+│   ├── endcaps_welltaps.png
+│   ├── special_route.png
 │   ├── placement.png
 │   ├── cts_clock_tree.png
-│   ├── post_cts_optimization.png
-│   ├── special_routing.png
 │   ├── post_route_design.png
 │   └── final_gdsii_layout.png
 │
@@ -133,27 +132,22 @@ The synthesis stage includes:
 - Timing analysis.
 - Gate-level schematic inspection.
 
+## Synthesis Results
+
 ### Synthesis Schematic
+![Schematic](Synthesis%20results/Schematic.png)
 
-![Synthesis Schematic](Synthesis_results/Schematic.png)
+### Synthesis Area Report
+![Synthesis Area Report](Synthesis%20results/Synthesis%20Area%20Report.png)
 
-### Synthesis Reports
+### Synthesis Power Report
+![Synthesis Power Report](Synthesis%20results/Synthesis%20Power%20Report.png)
 
-**Area Report**
+### Synthesis Gates Report
+![Synthesis Gates Report](Synthesis%20results/Synthesis%20gates%20report.png)
 
-![Synthesis Area](Synthesis_results/synthesis_area.png)
-
-**Gate Report**
-
-![Synthesis Gates](Synthesis_results/synthesis_gates.png)
-
-**Power Report**
-
-![Synthesis Power](Synthesis_results/synthesis_power.png)
-
-**Timing Report**
-
-![Synthesis Timing](Synthesis_results/synthesis_timing.png)
+### Synthesis Timing Report
+![Synthesis Timing Report](Synthesis%20results/Synthesis%20timing%20report.png)
 
 ## Physical Design Results
 
@@ -161,49 +155,33 @@ The synthesis stage includes:
 
 ![Floorplanning](Physical%20design%20results/Floorplanning.png)
 
-### Flipped Standard Cell Rows
+### Adding Rings
 
-![Flipped Standard Cell Rows](Physical%20design%20results/Flipped%20Standard%20Cell%20Rows.png)
-
-### Adding End Caps and Well Taps
-
-![Adding End Caps and Well Taps](Physical%20design%20results/Adding%20End%20caps%20%26%20Well%20taps.png)
+![Adding Rings](Physical%20design%20results/Adding%20rings.png)
 
 ### Adding Stripes
 
 ![Adding Stripes](Physical%20design%20results/Adding%20Stripes.png)
 
-### Adding Rings
+### Special Route
 
-![Adding Rings](Physical%20design%20results/Adding%20rings.png)
+![Special Route](Physical%20design%20results/Special%20Route.png)
+
+### Adding End Caps and Well Taps
+
+![Adding End Caps and Well Taps](Physical%20design%20results/Adding%20End%20caps%20%26%20Well%20taps.png)
 
 ### Placement
 
 ![Placement](Physical%20design%20results/placement.png)
 
-### Optimized Design
+### Layer Visibility
 
-![Optimized Design](Physical%20design%20results/Optimised%20design.png)
-
-### Optimized Report
-
-![Optimized Report](Physical%20design%20results/Optimized%20report.png)
-
-### Post CTS Optimization
-
-![Post CTS Optimization](Physical%20design%20results/Post%20CTS%20Optimization.png)
+![Layer Visibility](Physical%20design%20results/layer%20Visibility.png)
 
 ### CTS Clock Tree Debugger
 
 ![CTS Clock Tree Debugger](Physical%20design%20results/CTS%20Clock%20tree%20debugger.png)
-
-### Post CTS Optimized Report
-
-![Post CTS Optimized Report](Physical%20design%20results/Post%20CTS%20optimized%20report.png)
-
-### Special Route
-
-![Special Route](Physical%20design%20results/Special%20Route.png)
 
 ### Post Route Design
 
@@ -217,29 +195,6 @@ The synthesis stage includes:
 
 ![Final Saving GDSII](Physical%20design%20results/Final%20saving%20GDSII.png)
 
-### Layer Visibility
-
-![Layer Visibility](Physical%20design%20results/layer%20Visibility.png)
-
-### Timing Reports
-
-![Timing Report Pre CTS](Physical%20design%20results/Timing%20report%20prects.png)
-
-![Hold Timing Report Post CTS](Physical%20design%20results/hold%20timing%20report%20postcts.png)
-
-### Area Reports
-
-![Area Report Pre CTS](Physical%20design%20results/area%20report%20prects.png)
-
-![Area Report Post CTS](Physical%20design%20results/report%20area%20post%20cts.png)
-
-![Area Report Post Route](Physical%20design%20results/area%20report%20postroute.png)
-
-### Power Reports
-
-![Power Report Post CTS](Physical%20design%20results/report%20power%20postcts.png)
-
-![Power Report Post Route](Physical%20design%20results/report%20power%20postroute.png)
 
 ## Learning Outcomes
 
